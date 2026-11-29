@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151412">
+    <title>Corte, barba e acabamento | Barbearia Linha Fina</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-prototype>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LF</span><span>Linha Fina<small>Barbearia</small></span></a>
+            <nav aria-label="Menu principal">
+            <a href="index.html#servicos">Serviços</a>
+            <a class="button button-outline button-small" href="booking.html" data-catalog-link>Agendar</a>
+        </nav>
+    </div></header>
+<div class="prototype-banner">Protótipo navegável · Dados e ações simulados</div><main id="conteudo" class="home" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/photos/barbearia.webp" alt="" width="1440" height="960" fetchpriority="high">
+        <div class="wrap hero-copy">
+            <p class="eyebrow">Terça a sábado · 9h às 18h</p>
+            <h1 id="hero-title">Corte no estilo.<br><em>Hora marcada.</em></h1>
+            <p class="lead">Escolha o seu serviço e reserve um horário na Linha Fina.</p>
+            <a class="button" href="#servicos">Escolher serviços <span aria-hidden="true">↓</span></a>
+        </div>
+    </section>
+    <section class="wrap services" id="servicos" aria-labelledby="services-title">
+        <h2 id="services-title">Selecione seus serviços</h2>
+        <p class="lead">Escolha um serviço ou combine os três no mesmo horário.</p>
+        <form action="booking.html" method="get" data-catalog>
+                        <div class="service-grid" role="group" aria-label="Serviços disponíveis">
+                        <label class="service-option">
+            <input type="checkbox" name="services[]" value="cut"
+                data-name="Corte" data-price="4500"
+                data-minutes="30" >
+            <img src="assets/photos/corte.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Corte</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Clássico, degradê ou o corte que combina com você.</span>
+                <span class="service-meta"><b>R$ 45,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                <label class="service-option">
+            <input type="checkbox" name="services[]" value="beard"
+                data-name="Barba" data-price="3000"
+                data-minutes="30" >
+            <img src="assets/photos/barba.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Barba</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Contorno e alinhamento para valorizar seu estilo.</span>
+                <span class="service-meta"><b>R$ 30,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                <label class="service-option">
+            <input type="checkbox" name="services[]" value="finish"
+                data-name="Acabamento" data-price="2000"
+                data-minutes="30" >
+            <img src="assets/photos/acabamento.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Acabamento</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Ajuste de nuca e contornos entre dois cortes.</span>
+                <span class="service-meta"><b>R$ 20,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                    </div>
+            <div class="catalog-total" data-action-bar>
+                <div aria-live="polite"><strong data-catalog-total>R$ 0,00</strong><span data-catalog-duration>Escolha os serviços para calcular o tempo.</span></div>
+                <button class="button" type="submit">Continuar agendamento <span aria-hidden="true">→</span></button>
+            </div>
+        </form>
+    </section>
+    <section class="wrap customer-help" id="atendimento" aria-labelledby="help-title">
+        <h2 id="help-title">Atendimento ao cliente</h2>
+        <p>Para remarcar ou cancelar, informe à recepção o código do seu comprovante. Atendemos de terça a sábado, das 9h às 18h.</p>
+                    <p class="muted">As alterações são atendidas presencialmente na barbearia.</p>
+            </section>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Barbearia Linha Fina</strong><span>Terça a sábado, 9h às 18h</span><span>Projeto acadêmico · CEUB</span></div></footer>
+</body>
+</html>

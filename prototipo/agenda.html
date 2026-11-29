@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151412">
+    <title>Agenda da recepção | Barbearia Linha Fina</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-prototype>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LF</span><span>Linha Fina<small>Barbearia</small></span></a>
+            <span class="staff-label">Área da equipe</span>
+    </div></header>
+<div class="prototype-banner">Protótipo navegável · Dados e ações simulados</div><main id="conteudo" class="wrap inner" tabindex="-1">
+                        <div class="section-row">
+            <div><p class="eyebrow">Recepção</p><h1>Agenda da recepção</h1></div>
+            <form action="logout.html" method="post" data-logout><input type="hidden" name="csrf" value=""><button class="button button-secondary" type="submit">Sair</button></form>
+        </div>
+                <p class="notice" role="status" data-agenda-notice hidden></p>        <div class="agenda-controls">
+            <nav aria-label="Visões da agenda">
+                                    <a class="button button-outline" data-agenda-view="upcoming"
+                        href="agenda.html?view=upcoming&amp;filter_date=&amp;offset=0" aria-current="page">Próximos atendimentos</a>
+                                    <a class="button button-outline" data-agenda-view="history"
+                        href="agenda.html?view=history&amp;filter_date=&amp;offset=0">Histórico</a>
+                            </nav>
+            <form method="get" action="agenda.html" data-agenda-filter>
+                                <input type="hidden" name="view" value="upcoming">
+                <label>Data <input type="date" name="filter_date" value=""></label>
+                <button class="button button-outline" type="submit">Filtrar</button>
+                <a data-clear-filter href="agenda.html?view=upcoming&amp;filter_date=&amp;offset=0" hidden>Limpar data</a>
+            </form>
+        </div>
+        <p class="notice" data-agenda-empty hidden>Nenhum atendimento futuro para este filtro.</p>
+                    <div class="table-wrap" data-agenda-table role="region" aria-label="Lista de agendamentos" tabindex="0">
+                <table class="agenda-table">
+                    <thead><tr><th scope="col">Data e hora</th><th scope="col">Cliente</th><th scope="col">Serviços</th><th scope="col">Total</th><th scope="col">Situação</th><th scope="col">Ações</th></tr></thead>
+                    <tbody>
+                                            <tr data-agenda-row data-date="2026-12-02" data-status="booked">
+                            <td data-row-date>02/12/2026 · 10:30</td>
+                            <td>Alex Demo<small>(61) 90000-0000</small></td>
+                            <td>Corte, Barba<small>60 min</small></td>
+                            <td>R$ 75,00</td>
+                            <td><span class="badge" data-row-status>Agendado</span></td>
+                            <td>                                <a data-row-action href="edit.html?view=upcoming&amp;filter_date=&amp;offset=0" aria-label="Gerenciar reserva de Alex Demo">Gerenciar</a>
+                            </td>
+                        </tr>
+                                            <tr data-agenda-row data-date="2026-12-01" data-status="cancelled">
+                            <td data-row-date>01/12/2026 · 15:00</td>
+                            <td>Marina Demo<small>(61) 90000-0001</small></td>
+                            <td>Acabamento<small>30 min</small></td>
+                            <td>R$ 20,00</td>
+                            <td><span class="badge" data-row-status>Cancelado</span></td>
+                            <td>—</td>
+                        </tr>
+                                        </tbody>
+                </table>
+            </div>
+                    </main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Barbearia Linha Fina</strong><span>Terça a sábado, 9h às 18h</span><span>Projeto acadêmico · CEUB</span></div></footer>
+</body>
+</html>

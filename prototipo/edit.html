@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151412">
+    <title>Gerenciar agendamento | Barbearia Linha Fina</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-prototype>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LF</span><span>Linha Fina<small>Barbearia</small></span></a>
+            <span class="staff-label">Área da equipe</span>
+    </div></header>
+<div class="prototype-banner">Protótipo navegável · Dados e ações simulados</div><main id="conteudo" class="wrap inner" tabindex="-1">
+                <a data-agenda-back href="agenda.html?view=upcoming&amp;filter_date=&amp;offset=0">← Voltar à agenda</a>
+        <section class="form-panel narrow edit-panel">
+            <h1>Gerenciar agendamento</h1>
+            <p>Alex Demo · Corte, Barba · 60 min</p>
+            <p><strong>Horário atual</strong> 02/12/2026 · 10:30</p>
+            <form action="edit.html?view=upcoming&amp;filter_date=&amp;offset=0" method="post" class="stack"
+                data-schedule="reschedule" data-booking-id="1"
+                data-selected="">
+                <input type="hidden" name="csrf" value="">
+                <input type="hidden" name="expected" value="2026-12-02 10:30">
+                <input type="hidden" name="action" value="reschedule">
+                <div class="fields">
+                    <label>Nova data<input type="date" name="date" required value="2026-12-02"></label>
+                    <label>Novo horário<select name="time" required disabled><option value="">Consultar horários</option></select></label>
+                </div>
+                <p class="feedback" data-times-status role="status"></p>
+                <button class="button" type="submit" disabled>Salvar novo horário</button>
+            </form>
+            <details class="cancel-panel"><summary>Cancelar agendamento</summary>
+                <p>O horário ficará disponível para outra pessoa.</p>
+                <form method="post" action="edit.html?view=upcoming&amp;filter_date=&amp;offset=0" data-cancel>
+                    <input type="hidden" name="csrf" value="">
+                    <input type="hidden" name="expected" value="2026-12-02 10:30">
+                    <input type="hidden" name="action" value="cancel">
+                    <button class="button button-danger" type="submit">Confirmar cancelamento</button>
+                </form>
+            </details>
+        </section>
+    </main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Barbearia Linha Fina</strong><span>Terça a sábado, 9h às 18h</span><span>Projeto acadêmico · CEUB</span></div></footer>
+</body>
+</html>

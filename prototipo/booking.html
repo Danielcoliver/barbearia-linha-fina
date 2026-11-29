@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151412">
+    <title>Agende seu horário | Barbearia Linha Fina</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-prototype>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LF</span><span>Linha Fina<small>Barbearia</small></span></a>
+            <nav aria-label="Menu principal">
+            <a href="index.html#servicos">Serviços</a>
+            <a class="button button-outline button-small" href="booking.html">Agendar</a>
+        </nav>
+    </div></header>
+<div class="prototype-banner">Protótipo navegável · Dados e ações simulados</div><main id="conteudo" class="wrap inner" tabindex="-1">
+                <header class="booking-heading">
+    <div>
+        <a class="back-link" href="index.html">← Voltar ao início</a>
+        <h1>Agende seu horário</h1>
+        <p class="lead">Na Linha Fina, de terça a sábado, das 9h às 18h.</p>
+    </div>
+    <img src="assets/photos/barbearia.webp" alt="" width="1440" height="960">
+</header>
+<noscript><p class="notice">Ative o JavaScript para consultar os horários e concluir a reserva.</p></noscript>
+<form class="booking-form" action="booking.html" method="post" data-booking hidden
+    data-step="services" data-selected="" data-last-date="2026-12-31" novalidate>
+    <input type="hidden" name="csrf" value="">
+    <input type="hidden" name="request" value="">
+    <ol class="progress" aria-label="Etapas do agendamento">
+                    <li data-progress="services"><span>1</span>Serviços</li>
+                    <li data-progress="schedule"><span>2</span>Data e horário</li>
+                    <li data-progress="contact"><span>3</span>Contato</li>
+                    <li data-progress="review"><span>4</span>Revisão</li>
+            </ol>
+    <div class="booking-grid">
+        <div class="form-panel wizard-panel">
+            <section data-stage="services" aria-labelledby="step-services" hidden>
+                <h2 id="step-services" tabindex="-1">Escolha seus serviços</h2>
+                <p class="step-hint">Você pode combinar mais de um serviço na mesma reserva.</p>
+                <div class="service-grid wizard-services" role="group" aria-labelledby="step-services">
+                            <label class="service-option">
+            <input type="checkbox" name="services[]" value="cut"
+                data-name="Corte" data-price="4500"
+                data-minutes="30" >
+            <img src="assets/photos/corte.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Corte</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Clássico, degradê ou o corte que combina com você.</span>
+                <span class="service-meta"><b>R$ 45,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                <label class="service-option">
+            <input type="checkbox" name="services[]" value="beard"
+                data-name="Barba" data-price="3000"
+                data-minutes="30" >
+            <img src="assets/photos/barba.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Barba</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Contorno e alinhamento para valorizar seu estilo.</span>
+                <span class="service-meta"><b>R$ 30,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                <label class="service-option">
+            <input type="checkbox" name="services[]" value="finish"
+                data-name="Acabamento" data-price="2000"
+                data-minutes="30" >
+            <img src="assets/photos/acabamento.webp" alt="" width="640" height="426" loading="lazy">            <span class="service-copy">
+                <strong class="service-name">Acabamento</strong>
+                <span class="selection-tag" aria-hidden="true">✓ Selecionado</span>
+                <span class="service-description">Ajuste de nuca e contornos entre dois cortes.</span>
+                <span class="service-meta"><b>R$ 20,00</b><span>30 min</span></span>
+            </span>
+        </label>
+                        </div>
+            </section>
+            <section data-stage="schedule" aria-labelledby="step-schedule" hidden>
+                <h2 id="step-schedule" tabindex="-1">Escolha data e horário</h2>
+                <p class="step-hint">Horários de Brasília. As vagas consideram a duração dos seus serviços.</p>
+                <fieldset class="day-picker">
+                    <legend>Data</legend>
+                    <div class="day-controls">
+                        <button class="icon-button" type="button" data-day-nav="-1" aria-label="Datas anteriores">←</button>
+                        <p data-date-range aria-live="polite"></p>
+                        <button class="icon-button" type="button" data-day-nav="1" aria-label="Próximas datas">→</button>
+                    </div>
+                    <div class="date-options">
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-01" >
+                                <span><small>Ter</small><strong>01/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-02" >
+                                <span><small>Qua</small><strong>02/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-03" >
+                                <span><small>Qui</small><strong>03/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-04" >
+                                <span><small>Sex</small><strong>04/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-05" >
+                                <span><small>Sáb</small><strong>05/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-08" >
+                                <span><small>Ter</small><strong>08/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-09" >
+                                <span><small>Qua</small><strong>09/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-10" >
+                                <span><small>Qui</small><strong>10/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-11" >
+                                <span><small>Sex</small><strong>11/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-12" >
+                                <span><small>Sáb</small><strong>12/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-15" >
+                                <span><small>Ter</small><strong>15/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-16" >
+                                <span><small>Qua</small><strong>16/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-17" >
+                                <span><small>Qui</small><strong>17/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-18" >
+                                <span><small>Sex</small><strong>18/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-19" >
+                                <span><small>Sáb</small><strong>19/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-22" >
+                                <span><small>Ter</small><strong>22/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-23" >
+                                <span><small>Qua</small><strong>23/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-24" >
+                                <span><small>Qui</small><strong>24/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-25" >
+                                <span><small>Sex</small><strong>25/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-26" >
+                                <span><small>Sáb</small><strong>26/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-29" >
+                                <span><small>Ter</small><strong>29/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-30" >
+                                <span><small>Qua</small><strong>30/12</strong></span>
+                            </label>
+                                                    <label class="slot day" data-day>
+                                <input type="radio" name="date" value="2026-12-31" >
+                                <span><small>Qui</small><strong>31/12</strong></span>
+                            </label>
+                                            </div>
+                </fieldset>
+                <fieldset class="time-picker">
+                    <legend>Horário<span data-time-date></span></legend>
+                    <div class="time-options" data-time-options></div>
+                    <p class="feedback" data-times-status role="status">Selecione uma data para conferir as vagas.</p>
+                    <button class="button button-outline button-small" type="button" data-retry hidden>Tentar novamente</button>
+                    <button class="button button-outline button-small" type="button" data-find-next hidden>Ver próximo horário disponível</button>
+                    <p class="feedback" data-next-result role="status"></p>
+                </fieldset>
+            </section>
+            <section data-stage="contact" aria-labelledby="step-contact" hidden>
+                <h2 id="step-contact" tabindex="-1">Seus dados de contato</h2>
+                <p class="step-hint">A recepção usa o seu telefone se precisar falar sobre a reserva.</p>
+                <div class="fields contact-fields">
+                    <div class="contact-field">
+                        <label for="booking-name">Seu nome</label>
+                        <input id="booking-name" name="name" autocomplete="name" required minlength="2" maxlength="80"
+                            aria-describedby="name-error" value="">
+                        <p class="field-error" id="name-error" hidden></p>
+                    </div>
+                    <div class="contact-field">
+                        <label for="booking-phone">Telefone com DDD</label>
+                        <input id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" required maxlength="18"
+                            aria-describedby="phone-hint phone-error" value="">
+                        <p class="field-hint" id="phone-hint">Exemplo: (61) 90000-0000</p>
+                        <p class="field-error" id="phone-error" hidden></p>
+                    </div>
+                </div>
+            </section>
+            <section data-stage="review" aria-labelledby="step-review" hidden>
+                <h2 id="step-review" tabindex="-1">Revise sua reserva</h2>
+                <p class="step-hint">Confira os dados antes de confirmar.</p>
+                <dl class="details review-details">
+                    <div><dt>Serviços</dt><dd data-review="services"></dd></div>
+                    <div><dt>Duração e total</dt><dd data-review="total"></dd></div>
+                    <div><dt>Data e hora</dt><dd data-review="schedule"></dd></div>
+                    <div><dt>Nome</dt><dd data-review="name"></dd></div>
+                    <div><dt>Telefone</dt><dd data-review="phone"></dd></div>
+                </dl>
+                <div class="review-edit-actions">
+                    <button class="text-button" type="button" data-edit-step="services">Alterar serviços</button>
+                    <button class="text-button" type="button" data-edit-step="schedule">Alterar horário</button>
+                    <button class="text-button" type="button" data-edit-step="contact">Editar contato</button>
+                </div>
+                <p class="muted">Pagamento presencial na barbearia.</p>
+            </section>
+            <p class="feedback wizard-error" data-step-error role="alert"></p>
+        </div>
+        <aside class="summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">Resumo da reserva</h2>
+            <table><thead><tr><th scope="col">Serviço</th><th scope="col">Valor</th></tr></thead>
+                <tbody data-items></tbody>
+            </table>
+            <dl class="totals" aria-live="polite">
+                <div><dt>Duração</dt><dd data-duration>0 min</dd></div>
+                <div><dt>Total</dt><dd data-total>R$ 0,00</dd></div>
+            </dl>
+            <p class="summary-time" data-summary-time hidden></p>
+            <div class="wizard-actions" data-action-bar>
+                <div class="mobile-totals" aria-hidden="true"><strong data-mobile-total></strong><span data-mobile-duration></span></div>
+                <div class="wizard-buttons">
+                    <button class="button button-outline" type="button" data-back hidden>Voltar</button>
+                    <button class="button" type="button" data-next>Continuar <span aria-hidden="true">→</span></button>
+                    <button class="button" type="submit" data-confirm hidden>Confirmar agendamento</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+</form>
+    </main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Barbearia Linha Fina</strong><span>Terça a sábado, 9h às 18h</span><span>Projeto acadêmico · CEUB</span></div></footer>
+</body>
+</html>

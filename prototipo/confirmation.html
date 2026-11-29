@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#151412">
+    <title>Sua reserva | Barbearia Linha Fina</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/app.js" defer></script>
+</head>
+<body data-prototype>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header"><div class="wrap header-row">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">LF</span><span>Linha Fina<small>Barbearia</small></span></a>
+            <nav aria-label="Menu principal">
+            <a href="index.html#servicos">Serviços</a>
+            <a class="button button-outline button-small" href="booking.html">Agendar</a>
+        </nav>
+    </div></header>
+<div class="prototype-banner">Protótipo navegável · Dados e ações simulados</div><main id="conteudo" class="wrap inner" tabindex="-1">
+                <section class="form-panel narrow receipt">
+            <p class="eyebrow">Comprovante · LF-00001</p>
+            <h1>Agendamento confirmado</h1>
+            <dl class="details" data-confirmation>
+                <div><dt>Serviços</dt><dd data-confirm-services>Corte, Barba</dd></div>
+                <div><dt>Quando</dt><dd data-confirm-date>02/12/2026 · 10:30</dd></div>
+                <div><dt>Duração</dt><dd data-confirm-duration>60 min</dd></div>
+                <div><dt>Total</dt><dd data-confirm-price>R$ 75,00</dd></div>
+            </dl>
+                            <template data-confirmation-catalog>
+                                            <span data-service-id="cut" data-name="Corte"
+                            data-price="4500" data-minutes="30"></span>
+                                            <span data-service-id="beard" data-name="Barba"
+                            data-price="3000" data-minutes="30"></span>
+                                            <span data-service-id="finish" data-name="Acabamento"
+                            data-price="2000" data-minutes="30"></span>
+                                    </template>
+                        <p class="muted">Pagamento na barbearia.</p>            <section class="receipt-help" aria-labelledby="receipt-help-title">
+                <h2 id="receipt-help-title">Precisa alterar sua reserva?</h2>
+                <p>Informe à recepção o código <strong>LF-00001</strong>.
+                    Procure a barbearia presencialmente, de terça a sábado, das 9h às 18h.                </p>
+                            </section>
+            <div class="receipt-actions">
+                <button type="button" class="button" data-print hidden>Imprimir comprovante</button>
+                <a class="button button-outline" href="index.html">Voltar ao início</a>
+            </div>
+        </section>
+    </main>
+<footer class="site-footer"><div class="wrap footer-row"><strong>Barbearia Linha Fina</strong><span>Terça a sábado, 9h às 18h</span><span>Projeto acadêmico · CEUB</span></div></footer>
+</body>
+</html>
