@@ -2,7 +2,7 @@
 
 Projeto da Atividade Prática Bimestral de Desenvolvimento Web, Ciência da Computação, CEUB. Grupo 4, turma A de terça-feira, professor Valdemir S Silva.
 
-**Integrantes** — Jonathan Cardoso, Juan Arruda, Pedro Henrique Almeida e Daniel Cardoso.
+**Integrantes** — Jonathan Cardoso, Juan Arruda, Pedro Henrique Almeida e Daniel Cardozo.
 
 **Apresentação** — 1º/12/2026, às 09h20, conforme o cronograma. A data de postagem precisa ser confirmada no Moodle. O enunciado informa 30/11/2025 às 23h59.
 
